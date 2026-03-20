@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Kerika Time Tracker - Clockify Integration",
+  "version": "1.0.0",
+  "description": "Track time on Kerika cards using Clockify",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://*.kerika.com/*",
+    "https://*.kerika.net/*",
+    "https://*.dreamworld.solutions/*",
+    "https://api.clockify.me/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.kerika.com/*",
+        "https://*.kerika.net/*",
+        "https://*.dreamworld.solutions/*"
+      ],
+      "js": [
+        "content-scripts/kerika-detector.js",
+        "content-scripts/timer-injector.js"
+      ],
+      "css": ["styles/injected.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

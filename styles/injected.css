@@ -1,0 +1,70 @@
+.kerika-clockify-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 8px;
+}
+
+.clockify-timer-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-family: 'Roboto', 'Noto', sans-serif;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.87);
+  transition: background-color 0.2s, border-color 0.2s;
+  height: 30px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.clockify-timer-trigger:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.clockify-timer-trigger:focus-visible {
+  box-shadow: 0 0 0 2px rgba(98, 0, 238, 0.3);
+}
+
+.clockify-timer-trigger.running {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.clockify-timer-trigger.running:hover {
+  background-color: rgba(231, 76, 60, 0.08);
+}
+
+.clockify-timer-trigger.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.clockify-timer-trigger svg {
+  flex-shrink: 0;
+}
+
+.timer-display {
+  font-variant-numeric: tabular-nums;
+  min-width: 50px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.timer-display:empty {
+  min-width: 0;
+}
+
+.clockify-time-total {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.54);
+}
+
+.clockify-time-total:empty {
+  display: none;
+}
