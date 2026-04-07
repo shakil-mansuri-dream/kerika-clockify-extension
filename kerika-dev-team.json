@@ -1,0 +1,2116 @@
+{
+  "metadata": {
+    "title": "2026 Year Goals",
+    "subtitle": "Product Development Team Dashboard",
+    "logoUrl": "https://kerika.com/assets/images/kerika_logo.webp",
+    "lastUpdated": "2026-01-20"
+  },
+  "teamMembers": [
+    {
+      "alias": "arun",
+      "fullName": "Arun Kumar",
+      "email": "arun@kerika.com",
+      "avatarUrl": "https://kerika-test.s3.amazonaws.com/avatar/kerika-ea66a4cb-5f0e-4514-b01d-3ad8f6db0dc21733177622807.jpg",
+      "role": "Product Owner"
+    },
+    {
+      "alias": "chirag",
+      "fullName": "Chirag Moradiya",
+      "email": "chirag@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZs9cL9ndn_NL8i1SRvM3c2JjgfwCUxo4G3Uh9K2yV3AGvpqc=s96-c",
+      "role": "CTO & Architect"
+    },
+    {
+      "alias": "bina",
+      "fullName": "Bina Jani",
+      "email": "bina@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9nRT4LjfDp989Wovt7ztif3rQFMt8PvXdVqcuhvOI4jpwLyo=s96-c",
+      "role": "Business Analyst"
+    },
+    {
+      "alias": "sudhir",
+      "fullName": "Sudhir Dhameliya",
+      "email": "sudhird@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a-/AOh14Gh6srH1fVG77BuzkIMhmbJL1rCIzOPPBj1JyMWRHQ=s96-c",
+      "role": "Server Lead"
+    },
+    {
+      "alias": "shakil",
+      "fullName": "Shakil Mansuri",
+      "email": "shakilm@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocIi4WmBgnMtdjCj8i9cPwl_1z-2OaMTqLYB6PA3b_GY6Mwnyuc=s96-c",
+      "role": "UI Lead"
+    },
+    {
+      "alias": "denish",
+      "fullName": "Denish Kotadiya",
+      "email": "denish@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocKw8gCa2DgTG7XcLcy67IjUl1DzTpjiJUt9y4IA0M7NkiX8JvA=s96-c",
+      "role": "Server Developer"
+    },
+    {
+      "alias": "monek",
+      "fullName": "Monek Vaghani",
+      "email": "monek@dreamworld.dev",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocL3SJgSTM3OXRrVxPZ-4DUnlKsMSEMnomSnsrMXaycSFAS6u4c=s96-c",
+      "role": "UI Developer"
+    },
+    {
+      "alias": "qa",
+      "fullName": "QA Team",
+      "email": "qa@kerika.com",
+      "avatarUrl": "https://api.dicebear.com/7.x/initials/svg?seed=QA&backgroundColor=64748b",
+      "role": "Quality Assurance"
+    }
+  ],
+  "workItems": [
+    {
+      "id": "ai-create-board",
+      "title": "AI Helper: Create New Board/Template; Copy a Board",
+      "category": "product",
+      "currentPhase": "done",
+      "phaseStatus": "done",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": "2026-03-07",
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 0,
+      "description": "## Overview\nEnable users to create new boards and templates using AI assistance. The AI will guide users through the process of setting up a board structure based on their project requirements.\n\n### Key Features\n- **AI-Powered Board Creation**: Natural language interface to describe project needs\n- **Smart Template Suggestions**: AI recommends templates based on project type\n- **Board Copying**: Duplicate existing boards with AI enhancements\n\n### Use Cases\n- New user onboarding: Create first board via AI guidance\n- Regular users: Generate boards from text descriptions\n- Follow-up edits: Modify newly generated boards with AI assistance",
+      "milestones": null
+    },
+    {
+      "id": "ai-board-preview",
+      "title": "AI Helper: Show Board Preview While Creating Board",
+      "category": "product",
+      "currentPhase": "analysis",
+      "phaseStatus": "in-progress",
+      "phaseDueDate": "2026-03-14",
+      "targetDate": "2026-04-04",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 3,
+      "description": null,
+      "milestones": null
+    },
+    {
+      "id": "ai-external-file",
+      "title": "AI Helper: External file as context",
+      "category": "product",
+      "currentPhase": "planning",
+      "phaseStatus": "in-progress",
+      "phaseDueDate": "2026-03-14",
+      "targetDate": "2026-04-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "ownerDetails": [
+            {
+              "alias": "shakil",
+              "status": "done",
+              "doneDate": "2026-02-28"
+            },
+            {
+              "alias": "sudhir",
+              "status": "in-progress",
+              "dueDate": "2026-03-14"
+            }
+          ]
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 1,
+      "description": "## Overview\nAllow users to upload files (from PC, mobile, or tablet) and use them as context for AI chat and task assignment.\n\n### Key Features\n- **File Upload Support**: Upload files from any device\n- **File-to-Board Conversion**: Import tasks from Trello, spreadsheets, or notepads\n- **Contextual AI Chat**: Discuss uploaded files with AI assistance\n\n### Use Cases\n- Migrate tasks from other systems to Kerika boards\n- Create boards from existing task lists in spreadsheets\n- Generate cards from file contents",
+      "milestones": null
+    },
+    {
+      "id": "ai-tools-web",
+      "title": "AI Helper Tools: Web Search & Web Fetch",
+      "category": "product",
+      "currentPhase": "planning",
+      "phaseStatus": "in-progress",
+      "phaseDueDate": "2026-03-21",
+      "targetDate": "2026-04-04",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "ownerDetails": [
+            {
+              "alias": "shakil",
+              "status": "in-progress",
+              "dueDate": "2026-03-14"
+            },
+            {
+              "alias": "sudhir",
+              "status": "in-progress",
+              "dueDate": "2026-03-21"
+            }
+          ]
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 2,
+      "description": "## Overview\nProvide AI with web search and web fetch capabilities for better result generation.\n\n### Key Features\n- **Web Search**: Search public content like Google search\n- **Web Fetch**: Read content from public URLs\n- **Contextual Responses**: AI uses web content for better answers",
+      "milestones": null
+    },
+    {
+      "id": "ai-ask",
+      "title": "AI Helper: Read-only Chat in context of a Card/Board",
+      "category": "product",
+      "currentPhase": "development",
+      "phaseStatus": "on-hold",
+      "phaseDueDate": null,
+      "targetDate": "2026-04-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 4,
+      "description": "## Overview\nChat with AI in the context of a card or board. AI provides responses but cannot make edits in this milestone.\n\n### Key Features\n- **Card Context Chat**: AI can read and understand full card details\n- **Board Context Chat**: AI can access entire board structure\n- **Summary Mode**: Get board summaries without full card details\n- **File Attachment Reading**: AI can read card file attachments\n\n### Capabilities\n- Full card read access (without file attachments initially)\n- Board-level summary view\n- Individual card detail requests",
+      "milestones": [
+        {
+          "number": "M1",
+          "name": "string - Milestone name",
+          "status": "'pending' | 'in-progress' | 'completed' | 'blocked' | 'on-hold'",
+          "dueDate": "string (optional)",
+          "doneDate": "string (optional)"
+        }
+      ]
+    },
+    {
+      "id": "ai-edit",
+      "title": "AI Helper: Edit Board",
+      "category": "product",
+      "currentPhase": "analysis",
+      "phaseStatus": "in-progress",
+      "phaseDueDate": "2026-03-21",
+      "targetDate": "2026-05-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 5,
+      "description": "## Overview\nAI can perform editing operations on boards and cards with user approval.\n\n### Key Features\n- **Proposed Edits**: AI proposes changes for user review\n- **Approval Workflow**: Accept all, select specific, or reject changes\n- **Auto-Accept Mode**: Like Claude Code, auto-approve all AI edits\n- **Board Management**: Card and column operations via natural language\n\n### Use Cases\n- Follow-up edits on newly generated boards\n- Generate new content in existing boards\n- Bulk operations (trash cards, move to another board)\n- Natural language commands for board management",
+      "milestones": null
+    },
+    {
+      "id": "ai-reference-kerika",
+      "title": "AI Helper: Reference Kerika content into Prompt",
+      "category": "product",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-05-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 6,
+      "description": "## Overview\nUse @ references to precisely mention Kerika content in AI prompts.\n\n### Referenceable Content\n- Boards, Cards, Attachments\n- Subtasks, Users, Tags\n- Columns, File attachments\n\n### Key Features\n- **@ Mention System**: Type @ for auto-suggestions\n- **Chip Display**: Selected items appear as chips in prompt\n- **Precise Commands**: Target specific cards/boards for actions\n- **Multi-file Reference**: Specify different uses for different files",
+      "milestones": null
+    },
+    {
+      "id": "ai-tools-search",
+      "title": "AI Helper Tools: Kerika Search (Cards, SubTasks, Boards)",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-06-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 7,
+      "description": "## Overview\nAI can use Kerika's ElasticSearch-like search to find content.\n\n### Searchable Content\n- Cards, Boards, Subtasks\n- Attachments, Chats\n\n### Key Features\n- **Keyword Search**: Query-based content search\n- **Filtering**: Various query parameters\n- **AI-Initiated**: AI decides when to use search tool",
+      "milestones": null
+    },
+    {
+      "id": "ai-highlight-cards",
+      "title": "AI Helper: Highlight Cards on the Board",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-06-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 8,
+      "description": "## Overview\nAI can highlight specific cards on the board using filters.\n\n### Key Features\n- **Visual Highlighting**: Same as user filter highlighting\n- **AI-Initiated**: AI decides when to highlight\n- **Contextual**: Highlight critical cards, assigned cards, etc.",
+      "milestones": null
+    },
+    {
+      "id": "ai-quick-actions",
+      "title": "AI Helper: Quick Actions - Admin UI",
+      "category": "product",
+      "currentPhase": "analysis",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-07-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 9,
+      "description": "## Overview\nAdmin UI for managing contextual quick actions in AI Helper.\n\n### Quick Action Examples\n- **Home**: Create New Board\n- **Board**: Highlight critical cards, what's due this week\n- **Card**: Research this card, analyze bug, suggest fixes\n\n### Key Features\n- **Admin Management**: Product owner can configure quick actions\n- **Contextual**: Different actions for different locations\n- **Dynamic Rendering**: Based on data structure configuration",
+      "milestones": null
+    },
+    {
+      "id": "ai-billing",
+      "title": "AI Helper: Billing",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-08-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 10,
+      "description": "## Overview\nEnable billing for AI features.\n\n### Key Features\n- **Billing Enable**: Transition from free to paid AI features\n- **Feature Toggle**: Gradual rollout with feature toggles",
+      "milestones": null
+    },
+    {
+      "id": "ai-account-prefs",
+      "title": "AI Helper: Account-Level Preferences",
+      "category": "product",
+      "currentPhase": "analysis",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-08-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 11,
+      "description": "## Overview\nProvide account-level preferences for AI features.\n\n### Key Features\n- **Account Preferences**: Choose to use AI or not\n- **Board Selection**: Select which boards use AI",
+      "milestones": null
+    },
+    {
+      "id": "recurring-tasks",
+      "title": "Recurring Tasks",
+      "category": "product",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-09-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 12,
+      "description": "## Overview\nSupport for recurring tasks in Kerika.\n\n### Key Features\n- **Task Recurrence**: Create tasks that repeat on schedule\n- **Flexible Scheduling**: Various recurrence patterns\n- **Relevant to Automations**: Foundation for automation features",
+      "milestones": null
+    },
+    {
+      "id": "card-attributes",
+      "title": "Card Custom Attributes & Templates",
+      "category": "product",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-10-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 13,
+      "description": "## Overview\nUser-configurable custom attributes for cards with template support.\n\n### Current Limitations\n- Fixed attributes: title, description, due date, status\n- Limited status options, priority (high/low/critical)\n- Tags, checklists, chat\n\n### New Capabilities\n- **Custom Fields**: Rich text, single/multi select, date, user fields\n- **Validation Rules**: Per-field constraints\n- **Card Templates**: Bug cards, feature cards with different attributes\n- **Display Configuration**: Where attributes appear on board/card dialog\n- **Industry Templates**: Pre-configured templates for different industries",
+      "milestones": null
+    },
+    {
+      "id": "board-automation",
+      "title": "Board Automation Rules through Kerika UI (without AI)",
+      "category": "product",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-11-30",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 14,
+      "description": "## Overview\nBoard-level automation rules configurable through Kerika UI.\n\n### Key Features\n- **Validation Constraints**: Card can only move to Done if conditions met\n- **User-Defined Rules**: Business-specific workflow rules\n- **Automatic Actions**: Auto-move cards when conditions are met\n- **Template Integration**: Automations included in board templates\n\n### Scope\n- Within Kerika automations only\n- No external system integrations (calendar, Gmail, CRM) in this milestone",
+      "milestones": null
+    },
+    {
+      "id": "webhooks-mcp",
+      "title": "Webhooks Push Notification + MCP Server (OPTIONAL)",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 41,
+      "description": "## Overview\n**OPTIONAL MILESTONE** - Arun to decide if included in 2026 scope.\n\nExternal integration capabilities via webhooks and MCP server.\n\n### Key Features\n- **Webhook Support**: Publish Kerika events to external systems\n- **REST API Documentation**: Well-documented APIs\n- **MCP Server**: Kerika tools accessible as MCP server for AI integrations\n\n### Use Cases\n- N8N integration for business automation workflows\n- External AI-driven automation integration\n- Non-technical users can automate with natural language via AI tools",
+      "milestones": null
+    },
+    {
+      "id": "ai-vector-search",
+      "title": "AI Helper: Vector Search for User Content (OPTIONAL)",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 42,
+      "description": "## Overview\n**OPTIONAL MILESTONE** - Vector search capability for user's Kerika data.\n\n### Key Features\n- **Semantic Search**: Beyond keyword matching\n- **User Context**: Search within user's data\n- **AI-Controlled**: AI decides when to use vector vs keyword search",
+      "milestones": null
+    },
+    {
+      "id": "ai-public-search",
+      "title": "AI Helper: Public Content Vector Search (OPTIONAL)",
+      "category": "product",
+      "currentPhase": "architect",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 43,
+      "description": "## Overview\n**OPTIONAL MILESTONE** - AI can search Kerika's public content for better assistance.\n\n### Content Sources\n- Kerika Website\n- Blog Posts\n- User Guides (to be created)\n\n### Key Features\n- **Learn Kerika**: AI understands standard practices\n- **Use Case Guidance**: Suggest how to implement use cases\n- **Feature Support**: Know what's supported in Kerika",
+      "milestones": null
+    },
+    {
+      "id": "posthog-reports",
+      "title": "Set up PostHog Reports",
+      "category": "sales",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 15,
+      "description": "## Overview\nSet up various PostHog reports for Arun (Product Owner) for sales and marketing analytics.",
+      "milestones": null
+    },
+    {
+      "id": "drip-emails",
+      "title": "Drip Emails: Sync user details on Mautic",
+      "category": "sales",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 16,
+      "description": "## Overview\nSync user attributes from Kerika to Mautic for automated onboarding emails.\n\n### Scope\n- Push user data/attributes to Mautic\n- Mautic is already set up\n- Arun owns Mautic configuration for email campaigns\n- Development team syncs user attributes as Arun specifies",
+      "milestones": null
+    },
+    {
+      "id": "push-notification-api",
+      "title": "Mobile Push Notification API for Users [OPTIONAL]",
+      "category": "sales",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 44,
+      "description": "## Overview\nREST API to send mobile push notifications to specific users.\n\n### Background\n- Mobile push notifications were implemented before but not currently used\n- Arun wants to utilize this channel for marketing/sales\n\n### Scope\n- Provide REST API to send push notification to specific user\n- Can be integrated with Mautic for automated campaigns",
+      "milestones": null
+    },
+    {
+      "id": "user-admin-2",
+      "title": "User Admin 2.0",
+      "category": "sales",
+      "currentPhase": "po",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "po",
+          "owners": [
+            "arun"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "architect",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "analysis",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir",
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish",
+            "monek"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 17,
+      "description": "## Overview\nEnhancements to User Admin interface.\n\n### Key Features\n- **Configurable Columns**: Arun can select which columns to display\n- **Filtering on All Fields**: Currently missing, needed for research\n- **Miscellaneous Enhancements**: Already logged on main board",
+      "milestones": null
+    },
+    {
+      "id": "backup-automation",
+      "title": "Automated Backup Verification",
+      "category": "admin",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 18,
+      "description": "## Overview\nAutomated backup system with manual trigger capability.\n\n### Scope (This Year)\n- Automated routine backups (hourly/daily)\n- System admin can manually trigger backup\n\n### NOT in Scope (Deferred)\n- Restoration of specific board/account\n- Full system restore\n- These will be addressed when needed with additional development effort",
+      "milestones": null
+    },
+    {
+      "id": "server-claude-code",
+      "title": "Claude Code based Planning and Development",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 19,
+      "description": "## Overview\nAI-enabled development workflow for server team.\n\n### Goal\n- AI does the actual work\n- Human reviews, approves, suggests changes\n- Human-in-the-loop workflow\n- Proven and workable by end of year",
+      "milestones": null
+    },
+    {
+      "id": "ui-claude-code",
+      "title": "Claude Code based Planning and Development",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 20,
+      "description": "## Overview\nAI-enabled development workflow for UI team.\n\n### Goal\n- AI does the actual work\n- Human reviews, approves, suggests changes\n- Human-in-the-loop workflow\n- Proven and workable by end of year",
+      "milestones": null
+    },
+    {
+      "id": "prd-claude",
+      "title": "PRD management using Claude Code",
+      "category": "ba",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 21,
+      "description": "## Overview\nAI-enabled workflow for BA team's PRD management.",
+      "milestones": null
+    },
+    {
+      "id": "server-dto-mapping",
+      "title": "DTO/Record Mapping Standards with Standard Library",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 22,
+      "description": "## Overview\nTransition from shared entity models to layer-specific DTOs with proper mapping.\n\n### Current State\n- Entity model is used commonly from repository to service layer\n- No separation between layers\n\n### New Practice\n- **Controller Layer DTOs**: Separate DTOs for REST API layer\n- **Service Layer DTOs**: Separate DTOs for service components\n- **Record Preference**: Use Java records for immutable DTOs where mutation isn't needed\n- **Mutable DTOs**: Specific DTOs for cases requiring mutation\n\n### Scope\n- Find and evaluate standard library/framework for entity-to-DTO mapping\n- Finalize mapping practices (entity model to DTO, DTO to entity model)\n- Integrate into development workflow",
+      "milestones": null
+    },
+    {
+      "id": "server-library-docs",
+      "title": "Document Server Libraries and Standard Practices",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 23,
+      "description": "## Overview\nDocument all custom server libraries and standard practices to improve Claude Code development workflow.\n\n### Libraries to Document\n- **Kerika-specific libraries**: Custom developed for Kerika use\n- **Dreamworld libraries**: Shared across projects (Kerika, Hisab, etc.)\n\n### Documentation Aspects\n- **User Guide**: How to use as a user, available configurations\n- **Use Case Design**: What use cases it's designed for, how to use for each\n\n### Standard Practices to Document\n- Spring framework practices\n- API designing standards\n- Kafka messages (three types of messages)\n- Logging standards\n\n### Benefits\n- Improves Claude Code development workflow\n- AI can directly use this information to develop and suggest code",
+      "milestones": null
+    },
+    {
+      "id": "server-opentelemetry",
+      "title": "Distributed Tracing with OpenTelemetry and Context Propagation",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 24,
+      "description": "## Overview\nImplement distributed tracing using OpenTelemetry with proper context propagation for Kerika-specific attributes.\n\n### Contextual Attributes\n- **User**: Which user the request is for\n- **Board**: Which board the task is performed on\n- **Card**: Which card is being accessed\n\n### Technical Challenges\n- Spring Reactor context is different from non-reactive Java (ThreadLocal)\n- Need proper context propagation between reactive and non-reactive code\n- OpenTelemetry has libraries for this bridging\n\n### Goals\n- Context properly recognized everywhere\n- Context available in all logs\n- Context usable in business logic\n\n### Scope (Can be split)\n- Distributed tracing with OpenTelemetry\n- Context propagation and availability in logs",
+      "milestones": null
+    },
+    {
+      "id": "server-renovate",
+      "title": "Renovate for Maven Dependency Management",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 25,
+      "description": "## Overview\nImplement Renovate tool for automated Maven dependency management in microservices architecture.\n\n### Current State\n- Many libraries shared across services (common client libraries)\n- Manual dependency updates across multiple repositories\n\n### Renovate Benefits\n- Auto-upgrade internal libraries\n- Auto-upgrade external libraries\n- Auto-generate MRs when new versions are available\n- Easy dependency management through Maven",
+      "milestones": null
+    },
+    {
+      "id": "server-auto-mr-merge",
+      "title": "Automated MR Merging Workflow for Multi-Library Features",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 26,
+      "description": "## Overview\nAutomate the merge request workflow when features span multiple libraries and services.\n\n### Current Problem\n- Feature development involves changes across multiple Git repositories\n- Libraries have dependency chains (e.g., user-common → user-client → user-server → board-server)\n- MRs must be merged in specific order\n- Currently done manually, very time-consuming\n\n### Example Flow (Kerika Architecture)\n1. user-common is merged first\n2. user-common version is updated in user-client, then merged\n3. user-common version is updated in user-server, then merged\n4. user-client version is updated in board-server, then merged\n\n### Automation Goals\n- Detect which MRs need which versions\n- Merge in correct dependency order\n- Auto-apply new version to dependent MRs\n- Commit version updates and merge automatically",
+      "milestones": null
+    },
+    {
+      "id": "server-spring-boot-4",
+      "title": "Spring Boot 4 and Spring Cloud Upgrade",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "denish"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 27,
+      "description": "## Overview\nMigrate from Spring Boot 3 to Spring Boot 4.\n\n### Scope\n- Spring Boot major version upgrade (3 → 4)\n- Spring Cloud corresponding upgrade\n- Address breaking changes and migration requirements",
+      "milestones": null
+    },
+    {
+      "id": "server-kafka-upgrade",
+      "title": "Kafka Major Version Upgrade",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 28,
+      "description": "## Overview\nUpgrade Kafka to the latest major version.\n\n### Scope\n- Kafka major version upgrade\n- Address breaking changes and migration requirements\n- Update Kafka client libraries",
+      "milestones": null
+    },
+    {
+      "id": "server-redis-upgrade",
+      "title": "Redis Major Version Upgrade",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 29,
+      "description": "## Overview\nUpgrade Redis to the latest major version.\n\n### Scope\n- Redis major version upgrade\n- Address breaking changes and migration requirements\n- Update Redis client libraries",
+      "milestones": null
+    },
+    {
+      "id": "server-elasticsearch-reindex",
+      "title": "ElasticSearch Re-indexing Sysop Tool",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 30,
+      "description": "## Overview\nCreate a sysop tool for ElasticSearch re-indexing to handle disaster recovery and feature migrations.\n\n### Use Cases\n- **Disaster Recovery**: Re-index all data if ElasticSearch is lost\n- **Selective Re-indexing**: Re-index selected accounts, boards, or all users\n- **Feature Migrations**: Re-index into new index for new features\n\n### Capabilities\n- Re-index specific scope (account/board/all users)\n- Support versioned re-indexing into new indices\n- Automation support for new index creation",
+      "milestones": null
+    },
+    {
+      "id": "server-redis-pure-cache",
+      "title": "Redis as Pure Cache Server",
+      "category": "server",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "sudhir"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 31,
+      "description": "## Overview\nRefactor Redis usage to be a pure cache server, removing dependencies where Redis stores master data.\n\n### Current Problem\n- Some data in Redis is master data with no copy elsewhere\n- Redis is being used as actual storage, not just cache\n- Example: Initial context objects (user access to boards/accounts)\n- If cache is lost, there should be no problem - but currently there is\n\n### Goal\n- Cache meaning: If data isn't in cache, fetch from database\n- No data loss impact from cache server issues\n- Move critical data storage to appropriate persistent storage\n- Refactor architecture to remove storage dependencies on Redis",
+      "milestones": null
+    },
+    {
+      "id": "ui-css-standards",
+      "title": "CSS Writing Standards and Tooling",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 32,
+      "description": "## Overview\nUpdate CSS writing standards to make development faster and easier.\n\n### Current Problem\n- Major development time spent on writing CSS\n- Old CSS writing standards need updating\n\n### Options to Evaluate\n- **Tailwind CSS**: Evaluate adoption\n- **Similar Libraries**: Evaluate alternatives\n- **Current Standards**: If not adopting new tools, review and finalize current standards\n\n### Goals\n- Make CSS writing easy and fast\n- Document finalized standards\n- Train Claude on these standards for AI-assisted development",
+      "milestones": null
+    },
+    {
+      "id": "ui-component-docs",
+      "title": "Document UI Components for Claude Training",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 33,
+      "description": "## Overview\nDocument all custom UI components for AI training and human reference.\n\n### Current Problem\n- Claude/AI tools don't work well with Lit (not widely used)\n- Real issue: AI lacks knowledge of our custom components\n- Components were developed once but never well-documented\n- Even humans face problems using undocumented components\n\n### Component Libraries\n- **Kerika/Carrykana-specific**: Project-specific components\n- **Dreamworld-specific**: Cross-project shared components\n\n### Dual Purpose\n- **Primary**: Train AI (Claude) on component usage\n- **Secondary**: Human-readable documentation for developers\n\n### Documentation Content\n- Component usage guide\n- Available configurations\n- Use case examples",
+      "milestones": null
+    },
+    {
+      "id": "ui-redux-saga-docs",
+      "title": "Document Redux and Sagas Standards for Claude Training",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 34,
+      "description": "## Overview\nDocument Redux and Sagas standard practices for AI training and development workflow.\n\n### Standards to Document\n- **Redux State**: State structure and patterns\n- **Selectors**: Selector patterns and usage\n- **Sagas**: All flow patterns using Sagas\n\n### Benefits\n- Claude can help in planning phase\n- Claude can do development following our patterns\n- Consistent codebase following documented standards",
+      "milestones": null
+    },
+    {
+      "id": "ui-lit-upgrade",
+      "title": "Lit Framework Upgrade (2.x to 3.x)",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 35,
+      "description": "## Overview\nUpgrade Lit framework from version 2.x to 3.x.\n\n### Scope\n- Lit major version upgrade\n- Address breaking changes\n- Update all components using Lit",
+      "milestones": null
+    },
+    {
+      "id": "ui-mwc-upgrade",
+      "title": "Material Web Components (MWC) Upgrade",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 36,
+      "description": "## Overview\nUpgrade Dreamworld components to latest Material Web Components (MWC).\n\n### Component Hierarchy\n1. **MWC (Google)**: Base Material Web Components from Google\n2. **Dreamworld Components**: Extended from MWC, shared across projects\n3. **Project-specific**: Extended from Dreamworld (Kerika, Hisab specific)\n\n### Scope\n- MWC major version upgrade\n- Update all Dreamworld components to use latest MWC\n- Address breaking changes throughout the hierarchy",
+      "milestones": null
+    },
+    {
+      "id": "ui-renovate",
+      "title": "Renovate for UI Dependency Management",
+      "category": "ui",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "shakil"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "qa",
+          "owners": [
+            "qa"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 37,
+      "description": "## Overview\nImplement Renovate tool for automated UI dependency management.\n\n### Current State\n- Monthly manual activity to search and update library versions\n- Time-consuming and error-prone\n\n### Renovate Benefits\n- Automated dependency version checking\n- Auto-generate MRs for updates\n- Streamlined update workflow",
+      "milestones": null
+    },
+    {
+      "id": "ba-figma-prd",
+      "title": "Figma Mocks Integration in PRD",
+      "category": "ba",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": "2026-02-28",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 38,
+      "description": "## Overview\nEmbed Figma mocks directly in PRDs with automatic synchronization.\n\n### Current Problem\n- Figma's own embed plugin isn't very effective\n\n### Solution\n- Build custom service/tool to export Figma mocks\n- Serve Figma frames as images\n- Direct links to Figma frames render as images in PRD\n\n### Benefits\n- Figma and PRD always stay in sync\n- Visual mockups directly visible in PRD documentation\n- No manual screenshot updates needed",
+      "milestones": null
+    },
+    {
+      "id": "ba-meeting-transcript",
+      "title": "Meeting Transcript Automation",
+      "category": "ba",
+      "currentPhase": "planning",
+      "phaseStatus": "pending",
+      "phaseDueDate": null,
+      "targetDate": null,
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        },
+        {
+          "phase": "development",
+          "owners": [
+            "chirag"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 39,
+      "description": "## Overview\nAutomate meeting recordings to transcripts in PRD for Claude Code workflow.\n\n### Current Practice\n- Remember meetings and do analysis based on memory\n- No recorded history of discussions and decisions\n\n### New Practice\n- Record meetings in voice (Loom or audio file)\n- Auto-generate transcripts in PRD\n- Store meeting conclusions in notes section\n- ADR-style (Architectural Decision Record) documentation\n\n### Automation System\n- Input: Loom recording or audio file\n- Output: Transcript in PRD (Git repository)\n- Original audio stored in separate storage (not in Git)\n\n### Benefits\n- All meetings easily move to Git repository\n- Claude Code can use this context for planning and development\n- Decisions and discussions are recorded and searchable",
+      "milestones": null
+    },
+    {
+      "id": "ba-ux-prototyping-ai",
+      "title": "UX Prototyping with AI Tools (Loveable)",
+      "category": "ba",
+      "currentPhase": "planning",
+      "phaseStatus": "in-progress",
+      "phaseDueDate": null,
+      "targetDate": "2026-03-31",
+      "doneDate": null,
+      "phaseOwners": [
+        {
+          "phase": "planning",
+          "owners": [
+            "bina"
+          ],
+          "doneDate": null
+        }
+      ],
+      "priority": 40,
+      "description": "## Overview\nUse AI tools like Loveable for rapid UX prototyping.\n\n### Current Flow\n1. Describe idea\n2. BA/UX designer creates pencil sketch\n3. Implement in Figma\n\n### New Flow with AI\n1. Describe idea to AI (Loveable)\n2. Get rapid prototype/visualization\n3. Iterate quickly without manual design work\n\n### Scope for Prototyping Phase\n- Pure Loveable usage for ideation\n- Styling and branding not considered at this stage\n- Focus on quick idea visualization\n\n### End Vision\n- Same architecture useful for development\n- Developers can use generated components directly in code"
+    }
+  ]
+}
